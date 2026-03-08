@@ -1,2 +1,2 @@
-# Os-Assignment
-This is the assignment of Operating System course
+# Simple Operating System
+In the scope of Operating System's assignment, 
